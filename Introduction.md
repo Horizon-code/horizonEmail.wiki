@@ -2,7 +2,7 @@
 ***
 # Welcome to the horizonEmail wiki!
 
-### what is?
+### Description
 Small applicattion where the user can test:
 * The Signup/Signin/Signout actions.
 * Receive/Send/Reply emails.
