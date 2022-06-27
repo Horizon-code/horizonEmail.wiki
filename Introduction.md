@@ -2,7 +2,7 @@
 ***
 # Welcome to the horizonEmail wiki!
 
-_Description_
+## _Description_
 
 ***
 
